@@ -1,8 +1,2 @@
-export interface User{
-    id:number;
-    firstname:string;
-    lastname:string;
-    email:string;
-    role:'student'|'alumni';
-    isVerified:boolean;
-}
+// Re-export models from core
+export * from '../core/models/user.model';

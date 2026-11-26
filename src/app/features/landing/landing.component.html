@@ -1,0 +1,369 @@
+<div class="landing-page">
+
+  <!-- =======================================================================
+       HERO SECTION
+       ======================================================================= -->
+  <header class="hero-section" aria-labelledby="hero-title">
+    <div class="landing-container hero-grid">
+      
+      <!-- Left Column: Hero Text Content & Actions -->
+      <div class="hero-content">
+        <!-- Eyebrow label with short line before it -->
+        <div class="hero-eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">MENTORSHIP FOR A BRIGHTER CAREER</span>
+        </div>
+
+        <!-- Headline with gradient highlight on "walked your path" -->
+        <h1 id="hero-title" class="hero-title">
+          Learn from those who <span class="text-gradient">walked your path</span>
+        </h1>
+
+        <!-- Short descriptive paragraph -->
+        <p class="hero-subtitle">
+          Connect with graduates who know your curriculum and target industries.
+          Get honest feedback on your portfolio and resume, schedule 1-on-1 calls, and grow together.
+        </p>
+
+        <!-- Pill Buttons -->
+        <div class="hero-actions">
+          @if (authService.currentUser()) {
+            <a routerLink="/dashboard" class="btn btn-primary btn-lg">
+              <span>Go to my dashboard</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+              </svg>
+            </a>
+          } @else {
+            <a routerLink="/signup" class="btn btn-primary btn-lg">
+              <span>Get started</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-secondary btn-lg">
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+              </svg>
+              <span>See how it works</span>
+            </a>
+          }
+        </div>
+      </div>
+
+      <!-- Right Column: Glowing Abstract 3D Blue Orb/Blob -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb-container">
+          <div class="orb-glow-backdrop"></div>
+          <div class="orb-main">
+            <div class="orb-highlight"></div>
+            <div class="orb-inner-ring"></div>
+          </div>
+          <!-- Floating glass pill accent -->
+          <div class="orb-floating-badge">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#10b981" aria-hidden="true">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+            </svg>
+            <span>Verified .edu community</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- =======================================================================
+       HOW IT WORKS SECTION
+       ======================================================================= -->
+  <section id="how-it-works" class="section how-it-works-section" aria-labelledby="how-it-works-title">
+    <div class="landing-container">
+      
+      <div class="section-header text-center">
+        <span class="section-kicker">Simple Process</span>
+        <h2 id="how-it-works-title" class="section-title">How it works</h2>
+        <p class="section-subtitle">Three structured steps to connect, learn, and grow your career with Aluma.</p>
+      </div>
+
+      <div class="steps-grid">
+        
+        <!-- Step 1 -->
+        <article class="step-card fade-in-on-scroll">
+          <div class="step-number" aria-hidden="true">01</div>
+          <div class="step-icon-box">
+            <svg class="step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z" />
+              <path d="M6 6h10" />
+              <path d="M6 10h10" />
+              <path d="M6 14h6" />
+              <circle cx="18" cy="16" r="3" />
+            </svg>
+          </div>
+          <h3 class="step-card-title">Sign up with your .edu email</h3>
+          <p class="step-card-text">
+            Register using your university credentials to gain instant access to our verified campus directory.
+          </p>
+        </article>
+
+        <!-- Step 2 -->
+        <article class="step-card fade-in-on-scroll">
+          <div class="step-number" aria-hidden="true">02</div>
+          <div class="step-icon-box">
+            <svg class="step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+              <circle cx="11" cy="11" r="3" />
+            </svg>
+          </div>
+          <h3 class="step-card-title">Find a mentor or define what you offer</h3>
+          <p class="step-card-text">
+            Search mentors by industry, role, and schedule, or publish your available tracks as an alumnus.
+          </p>
+        </article>
+
+        <!-- Step 3 -->
+        <article class="step-card fade-in-on-scroll">
+          <div class="step-number" aria-hidden="true">03</div>
+          <div class="step-icon-box">
+            <svg class="step-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="step-card-title">Connect and grow with private notes and video calls</h3>
+          <p class="step-card-text">
+            Send structured connection requests, collaborate via private shared notes, and host live 1-on-1 video calls.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================================
+       FEATURES SECTION (5 Features)
+       ======================================================================= -->
+  <section id="features" class="section features-section" aria-labelledby="features-title">
+    <div class="landing-container">
+
+      <div class="section-header text-center">
+        <span class="section-kicker">Core Tools</span>
+        <h2 id="features-title" class="section-title">Features built for real mentorship</h2>
+        <p class="section-subtitle">Practical tools designed specifically for students and alumni.</p>
+      </div>
+
+      <div class="features-grid">
+
+        <!-- Feature 1: Verified .edu profiles -->
+        <article class="feature-card fade-in-on-scroll">
+          <div class="feature-icon-wrapper">
+            <svg class="feature-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Verified .edu profiles</h3>
+          <p class="feature-text">
+            Exclusive to academic community members with verified badges to ensure trust and safety across all interactions.
+          </p>
+        </article>
+
+        <!-- Feature 2: Mentorship types -->
+        <article class="feature-card fade-in-on-scroll">
+          <div class="feature-icon-wrapper">
+            <svg class="feature-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Mentorship tracks</h3>
+          <p class="feature-text">
+            Targeted guidance categories including Resume Review, Weekly Coaching, Portfolio Review, Mock Interview, and Career Advice.
+          </p>
+        </article>
+
+        <!-- Feature 3: Connection requests -->
+        <article class="feature-card fade-in-on-scroll">
+          <div class="feature-icon-wrapper">
+            <svg class="feature-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <line x1="19" y1="8" x2="19" y2="14" />
+              <line x1="22" y1="11" x2="16" y2="11" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Connection requests</h3>
+          <p class="feature-text">
+            Send and receive connection requests with clear Pending and Accepted statuses to manage your mentoring commitments.
+          </p>
+        </article>
+
+        <!-- Feature 4: Private meeting notes with live video calls -->
+        <article class="feature-card fade-in-on-scroll">
+          <div class="feature-icon-wrapper">
+            <svg class="feature-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+              <polyline points="10 9 9 9 8 9" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Private meeting notes & live calls</h3>
+          <p class="feature-text">
+            Shared private notes with emoji reactions, file attachments, and built-in WebRTC video calling directly in the browser.
+          </p>
+        </article>
+
+        <!-- Feature 5: Advanced search -->
+        <article class="feature-card feature-card-wide fade-in-on-scroll">
+          <div class="feature-icon-wrapper">
+            <svg class="feature-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="21" x2="4" y2="14" />
+              <line x1="4" y1="10" x2="4" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12" y2="3" />
+              <line x1="20" y1="21" x2="20" y2="16" />
+              <line x1="20" y1="12" x2="20" y2="3" />
+              <line x1="1" y1="14" x2="7" y2="14" />
+              <line x1="9" y1="8" x2="15" y2="8" />
+              <line x1="17" y1="16" x2="23" y2="16" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Advanced search</h3>
+          <p class="feature-text">
+            Filter by role, industry, day of the week, and time slot, with relevance scoring and pagination to find your exact match.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================================
+       FOR STUDENTS / FOR ALUMNI SECTION
+       ======================================================================= -->
+  <section id="audiences" class="section audiences-section" aria-labelledby="audiences-title">
+    <div class="landing-container">
+
+      <div class="section-header text-center">
+        <span class="section-kicker">Two Sides, One Community</span>
+        <h2 id="audiences-title" class="section-title">Built for Students and Alumni</h2>
+        <p class="section-subtitle">Whether you are starting out or ready to give back, Aluma provides the right tools.</p>
+      </div>
+
+      <div class="audiences-grid">
+        
+        <!-- Column 1: For Students -->
+        <article id="for-students" class="audience-column student-column fade-in-on-scroll">
+          <div class="audience-header">
+            <div class="audience-icon-badge">
+              <svg class="audience-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div>
+              <span class="audience-tag">Students</span>
+              <h3 class="audience-heading">For students</h3>
+            </div>
+          </div>
+
+          <ul class="audience-benefits-list">
+            <li class="benefit-item">
+              <svg class="benefit-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+              </svg>
+              <span><strong>Search mentors:</strong> Browse verified alumni by industry, company background, and availability.</span>
+            </li>
+            <li class="benefit-item">
+              <svg class="benefit-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+              </svg>
+              <span><strong>Portfolio & CV reviews:</strong> Get direct, constructive feedback before your job interviews.</span>
+            </li>
+            <li class="benefit-item">
+              <svg class="benefit-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+              </svg>
+              <span><strong>Private meeting notes:</strong> Keep all action items and notes stored safely in one shared space.</span>
+            </li>
+          </ul>
+
+          <div class="audience-action">
+            <a routerLink="/signup" class="btn btn-primary btn-block">Sign up as student</a>
+          </div>
+        </article>
+
+        <!-- Column 2: For Alumni -->
+        <article id="for-alumni" class="audience-column alumni-column fade-in-on-scroll">
+          <div class="audience-header">
+            <div class="audience-icon-badge">
+              <svg class="audience-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+            </div>
+            <div>
+              <span class="audience-tag alumni-tag">Alumni</span>
+              <h3 class="audience-heading">For alumni</h3>
+            </div>
+          </div>
+
+          <ul class="audience-benefits-list">
+            <li class="benefit-item">
+              <svg class="benefit-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+              </svg>
+              <span><strong>Manage mentorship tracks:</strong> Offer specific coaching sessions tailored to your expertise.</span>
+            </li>
+            <li class="benefit-item">
+              <svg class="benefit-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+              </svg>
+              <span><strong>Flexible schedule:</strong> Define your availability (weekdays, weekends, mornings, evenings) on your terms.</span>
+            </li>
+            <li class="benefit-item">
+              <svg class="benefit-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+              </svg>
+              <span><strong>Give back to your university:</strong> Help students from your alma mater transition confidently to industry.</span>
+            </li>
+          </ul>
+
+          <div class="audience-action">
+            <a routerLink="/signup" class="btn btn-secondary btn-block">Join as alumni mentor</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================================
+       FINAL CALL TO ACTION BANNER
+       ======================================================================= -->
+  <section class="section cta-section" aria-labelledby="cta-title">
+    <div class="landing-container">
+      <div class="cta-banner fade-in-on-scroll">
+        <div class="cta-content">
+          <h2 id="cta-title" class="cta-title">Ready to join Aluma?</h2>
+          <p class="cta-subtitle">
+            Sign up with your university .edu email to connect with mentors and peers today.
+          </p>
+        </div>
+        <div class="cta-action">
+          <a routerLink="/signup" class="btn btn-cta btn-lg">
+            <span>Create my account</span>
+            <svg class="btn-arrow" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
